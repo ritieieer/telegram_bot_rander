@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: telegram-bot
+    env: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: python H.py
+    envVars:
+      - key: TELEGRAM_BOT_TOKEN
+        sync: false
+      - key: OWNER_ID
+        value: "8406101760"
+      - key: ADMIN_ID
+        value: "8406101760"
+      - key: YOUR_USERNAME
+        value: "@ritikxyzhost"
+      - key: UPDATE_CHANNEL
+        value: "https://t.me/ritikxyzhost"
